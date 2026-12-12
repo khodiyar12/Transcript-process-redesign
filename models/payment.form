@@ -1,0 +1,46 @@
+{
+  "components": [
+    {
+      "type": "text",
+      "text": "## Pay transcript fee\nAmount: Rs {{feeDecision.fee}} - ready in {{feeDecision.slaDays}} days",
+      "id": "Field_17"
+    },
+    {
+      "type": "radio",
+      "key": "paymentMode",
+      "label": "Payment mode",
+      "validate": {
+        "required": true
+      },
+      "values": [
+        {
+          "label": "UPI",
+          "value": "upi"
+        },
+        {
+          "label": "Net banking",
+          "value": "netbanking"
+        }
+      ],
+      "id": "Field_18"
+    },
+    {
+      "type": "textfield",
+      "key": "paymentRef",
+      "label": "Transaction / UTR reference (min 8 characters)",
+      "validate": {
+        "required": true
+      },
+      "id": "Field_19"
+    }
+  ],
+  "type": "default",
+  "id": "payment",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  },
+  "schemaVersion": 18
+}

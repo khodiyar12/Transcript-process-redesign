@@ -1,0 +1,8 @@
+KPI,AS-IS (first-hand experience),Source,TO-BE (estimate),Assumption behind the estimate,Expected change
+Time to HOD approval,1 hour to 3-4 working days,First-hand experience (2026),Same day in most cases,HOD approves online between meetings or classes; approval still waits if the HOD is on leave,Removes delays from meetings and classes; HOD leave still a risk (next step: alternate approver)
+Total time from request to transcript,About 1 to 5 working days,First-hand experience (2026),About 1 working day in most cases,CoE keeps its same-day issue; HOD leave remains a risk,Faster and more predictable except when the HOD is on leave
+Trips to college per request,1 or more (about 100 km round trip each in the case studied),First-hand experience (2026),1 planned trip (hard-copy pickup only),Request; approval and payment move online,Extra trips removed
+On-campus waiting at the CoE office,Up to about 3 hours,First-hand experience (2026),About 0,CoE prepares the transcript before the student arrives,About 3 hours saved per request
+Rework for an invalid registration number,Possible; corrected at the counter,Standard procedure,Caught at submission,Form validates the registration number,Counter rework removed
+Number of in-person hand-offs of the paper letter,3 (Student to HOD; HOD to Student; Student to CoE),AS-IS model,0 (all routed digitally),Approval and payment handled in the portal,3 fewer hand-offs
+Copies and fee,1 copy per request; about Rs 1000 (approximate),First-hand experience (2026),Unchanged,Fee policy not part of the redesign,No change

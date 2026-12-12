@@ -1,0 +1,120 @@
+{
+  "components": [
+    {
+      "text": "# Transcript request",
+      "type": "text",
+      "layout": {
+        "row": "Row_0ejvf7j",
+        "columns": null
+      },
+      "id": "Field_1mnpf4t"
+    },
+    {
+      "label": "Full name",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0rykajo",
+        "columns": null
+      },
+      "id": "Field_0wywels",
+      "key": "studentName",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Roll number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0hlvoho",
+        "columns": null
+      },
+      "id": "Field_1g55sm8",
+      "key": "rollNumber",
+      "validate": {
+        "required": true
+      }
+    },
+    {
+      "label": "Department",
+      "values": [
+        {
+          "label": "cse",
+          "value": "value"
+        },
+        {
+          "label": "it",
+          "value": "value2"
+        },
+        {
+          "label": "ece",
+          "value": "value3"
+        },
+        {
+          "label": "mech",
+          "value": "value4"
+        }
+      ],
+      "type": "select",
+      "layout": {
+        "row": "Row_0jdouuo",
+        "columns": null
+      },
+      "id": "Field_14p9p6v",
+      "key": "department",
+      "validate": {
+        "required": true
+      },
+      "searchable": false,
+      "disabled": false
+    },
+    {
+      "label": "Number of copies",
+      "type": "number",
+      "layout": {
+        "row": "Row_1o27zgf",
+        "columns": null
+      },
+      "id": "Field_0slwaw9",
+      "key": "copies",
+      "defaultValue": 1
+    },
+    {
+      "label": "Phone Number",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0cskqk8",
+        "columns": null
+      },
+      "id": "Field_0l3m9wa",
+      "key": "phonenumber",
+      "validate": {
+        "required": true,
+        "validationType": "phone"
+      }
+    },
+    {
+      "label": "Email",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_04dx5em",
+        "columns": null
+      },
+      "id": "Field_0r4rjgh",
+      "key": "email",
+      "validate": {
+        "required": true,
+        "validationType": "email"
+      }
+    }
+  ],
+  "type": "default",
+  "id": "transcript-request",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.54.0"
+  },
+  "schemaVersion": 19
+}

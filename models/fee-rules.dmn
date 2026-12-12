@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="https://www.omg.org/spec/DMN/20191111/MODEL/" xmlns:dmndi="https://www.omg.org/spec/DMN/20191111/DMNDI/" xmlns:dc="http://www.omg.org/spec/DMN/20180521/DC/" xmlns:modeler="http://camunda.org/schema/modeler/1.0" id="Definitions_feeRules" name="Fee rules" namespace="http://camunda.org/schema/1.0/dmn" exporter="Camunda Modeler" exporterVersion="5.52.0" modeler:executionPlatform="Camunda Cloud" modeler:executionPlatformVersion="8.8.0">
+  <decision id="fee-rules" name="Determine fee and due date">
+    <decisionTable id="DecisionTable_feeRules" hitPolicy="FIRST">
+      <input id="Input_copies" label="Number of copies">
+        <inputExpression id="InputExpression_copies" typeRef="number"><text>copies</text></inputExpression>
+      </input>
+      <output id="Output_fee" label="Fees (Rs)" name="fee" typeRef="number" />
+      <output id="Output_days" label="Days to complete" name="slaDays" typeRef="number" />
+      <rule id="Rule_1">
+        <description>Up to 2 copies (replace with your college's real fees)</description>
+        <inputEntry id="Rule_1_in"><text>&lt;= 2</text></inputEntry>
+        <outputEntry id="Rule_1_fee"><text>300 * copies</text></outputEntry>
+        <outputEntry id="Rule_1_days"><text>7</text></outputEntry>
+      </rule>
+      <rule id="Rule_2">
+        <description>3 or more copies</description>
+        <inputEntry id="Rule_2_in"><text>&gt; 2</text></inputEntry>
+        <outputEntry id="Rule_2_fee"><text>250 * copies</text></outputEntry>
+        <outputEntry id="Rule_2_days"><text>10</text></outputEntry>
+      </rule>
+      <rule id="Rule_3">
+        <description>Catch-all if copies is missing</description>
+        <inputEntry id="Rule_3_in"><text>-</text></inputEntry>
+        <outputEntry id="Rule_3_fee"><text>300</text></outputEntry>
+        <outputEntry id="Rule_3_days"><text>7</text></outputEntry>
+      </rule>
+    </decisionTable>
+  </decision>
+  <dmndi:DMNDI>
+    <dmndi:DMNDiagram id="DMNDiagram_feeRules">
+      <dmndi:DMNShape id="DMNShape_feeRules" dmnElementRef="fee-rules"><dc:Bounds height="80" width="180" x="160" y="100" /></dmndi:DMNShape>
+    </dmndi:DMNDiagram>
+  </dmndi:DMNDI>
+</definitions>

@@ -1,0 +1,74 @@
+{
+  "components": [
+    {
+      "type": "text",
+      "text": "## HOD approval",
+      "id": "Field_10"
+    },
+    {
+      "type": "textfield",
+      "key": "studentName",
+      "label": "Student",
+      "disabled": true,
+      "id": "Field_11"
+    },
+    {
+      "type": "textfield",
+      "key": "rollNumber",
+      "label": "Roll number",
+      "disabled": true,
+      "id": "Field_12"
+    },
+    {
+      "type": "textfield",
+      "key": "department",
+      "label": "Department",
+      "disabled": true,
+      "id": "Field_13"
+    },
+    {
+      "type": "textfield",
+      "key": "purpose",
+      "label": "Purpose",
+      "disabled": true,
+      "id": "Field_14"
+    },
+    {
+      "type": "radio",
+      "key": "hodDecision",
+      "label": "Decision",
+      "validate": {
+        "required": true
+      },
+      "values": [
+        {
+          "label": "Approve and forward to CoE",
+          "value": "approve"
+        },
+        {
+          "label": "Send back to student",
+          "value": "reject"
+        }
+      ],
+      "id": "Field_15"
+    },
+    {
+      "type": "textarea",
+      "key": "hodRemarks",
+      "label": "What needs to be corrected?",
+      "conditional": {
+        "hide": "=hodDecision != \"reject\""
+      },
+      "id": "Field_16"
+    }
+  ],
+  "type": "default",
+  "id": "hod-approval",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.8.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.52.0"
+  },
+  "schemaVersion": 18
+}
