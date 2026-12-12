@@ -177,4 +177,4 @@ The TO-BE model was deployed to a local Camunda 8 Run cluster and run end to end
 
 **Skills shown:** process mapping (BPMN 2.0) · pain-point and root-cause analysis · process redesign · decision modelling (DMN) · workflow automation (Camunda 8, FEEL) · KPI definition
 
-*Author: Shivam Shukla · B.E. Computer Science and Engineering (2026) · [LinkedIn URL] · [Notion portfolio URL]*
+*Author: Shivam Shukla · B.E. Computer Science and Engineering (2026)*
