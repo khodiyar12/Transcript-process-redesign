@@ -158,7 +158,7 @@ The TO-BE model was deployed to a local Camunda 8 Run cluster and run end to end
 
 - Validate the findings with a short survey of students and a conversation with examination office staff.
 - Add an **alternate approver**: if the HOD has not approved within 24 hours (for example, on leave), route the request to a deputy. This removes the remaining worst case of 3–4 working days.
-- Write a full **requirements pack** for a "Document Request & Tracking Portal": user stories, acceptance criteria, wireframes and a traceability matrix back to these pain points.
+- ✅ Wrote a full requirements pack for the portal: https://github.com/khodiyar12/document-portal-requirements
 - Build a **project plan** to deliver it: WBS, critical path, risk register and budget.
 
 ---
